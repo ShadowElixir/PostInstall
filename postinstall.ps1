@@ -22,8 +22,8 @@ else {
         $oact = Read-Host "Would you like to activate Microsoft Office? (y/n)"
     }
     $act = Read-Host "Would you like to activate Windows? (y/n)"
-    $store = Read-Host "Would you like to keep or install the Microsoft Store? (y/n)"
-    $xbox = Read-Host "Would you like to keep or install Xbox components? (y/n)"
+    $store = Read-Host "Would you like to install the Microsoft Store? (y/n)"
+    $xbox = Read-Host "Would you like to install Xbox components? (y/n)"
     $autoupdates = Read-Host "Would you like all installed applications to auto-update on startup? (y/n)" 
     $cookies = Read-Host "Would you like cookies and site data to be cleared by default on exit in the LibreWolf Browser? (y/n)"
     if ($productname -match "^Windows 10" -and $productname -notmatch "LTSC|LTSB") {
