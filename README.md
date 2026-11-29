@@ -32,7 +32,7 @@ This is especially useful if you want to add PostInstall to a script, like [Vari
 
 [AB Download Manager Browser Integration](https://addons.mozilla.org/en-US/firefox/addon/ab-download-manager/)
 
-## Brave
+## Helium
 ### Install these extensions:
 [Linguist](https://chrome.google.com/webstore/detail/gbefmodhlophhakmoecijeppjblibmie)
 
