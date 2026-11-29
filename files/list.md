@@ -9,7 +9,7 @@ This script will install the following software using WinGet:
 - AB Download Manager
 - 7zip
 - LibreWolf (Firefox-based browser)
-- Brave (Chromium-based browser)
+- Helium (Chromium-based browser)
 - OBS Studio (Screen recorder and virtual camera)
 - SumatraPDF
 - qBittorrent
