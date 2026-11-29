@@ -74,7 +74,7 @@ winget install -e --id clsid2.mpc-hc --accept-package-agreements --accept-source
 winget install -e --id amir1376.ABDownloadManager --accept-package-agreements --accept-source-agreements
 winget install -e --id 7zip.7zip --accept-package-agreements --accept-source-agreements
 winget install -e --id LibreWolf.LibreWolf --accept-package-agreements --accept-source-agreements
-winget install -e --id Brave.Brave --accept-package-agreements --accept-source-agreements
+winget install -e --id ImputNet.Helium --accept-package-agreements --accept-source-agreements
 winget install -e --id OBSProject.OBSStudio --accept-package-agreements --accept-source-agreements
 winget install -e --id qBittorrent.qBittorrent --accept-package-agreements --accept-source-agreements
 winget install -e --id AdrienAllard.FileConverter --accept-package-agreements --accept-source-agreements
